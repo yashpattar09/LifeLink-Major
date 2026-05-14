@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "56154827817",
+    "firebase_url": "https://lifelink-e7e3a-default-rtdb.firebaseio.com",
+    "project_id": "lifelink-e7e3a",
+    "storage_bucket": "lifelink-e7e3a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56154827817:android:7385d2807528c1de124038",
+        "android_client_info": {
+          "package_name": "com.mycompany.lifelink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnXAhRq5IlIgpGe9rFaDbOJYz4HhG1qZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

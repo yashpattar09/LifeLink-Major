@@ -1,0 +1,78 @@
+name: lifelink
+description: "LifeLink - Real-time Health Monitoring App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core & Services
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  firebase_database: ^11.1.4
+  cloud_firestore: ^5.4.4
+
+  # State Management
+  provider: ^6.1.2
+
+  # Charts for Analytics
+  fl_chart: ^0.69.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+
+  # Utilities
+  intl: ^0.19.0
+
+  # AI & TTS
+  google_generative_ai: ^0.4.6
+  flutter_tts: ^4.2.0
+  http: ^1.2.2
+
+  # PDF text extraction
+  pdf: ^3.10.0
+
+  # URL Launcher (for Health Report AI app)
+  url_launcher: ^6.3.1
+
+  # File picker for WebView file upload (Streamlit "Browse files")
+  file_selector: ^1.0.3
+
+  # File handling
+  path_provider: ^2.1.3
+  open_filex: ^4.5.0
+
+  # Google Maps Flutter (for Live Location section)
+  google_maps_flutter: ^2.9.0
+
+  # WebView for in-app Health Report embed
+  webview_flutter: ^4.10.0
+  flutter_local_notifications: ^21.0.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
